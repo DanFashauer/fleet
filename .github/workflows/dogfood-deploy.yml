@@ -54,6 +54,7 @@ permissions:
 
 jobs:
   deploy:
+    if: ${{ github.repository == 'fleetdm/fleet' }}
     name: Deploy Fleet Dogfood Environment
     runs-on: ubuntu-latest
     steps:
