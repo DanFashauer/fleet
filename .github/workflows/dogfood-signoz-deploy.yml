@@ -29,6 +29,7 @@ permissions:
 
 jobs:
   deploy:
+    if: ${{ github.repository == 'fleetdm/fleet' }}
     name: Deploy Dogfood SigNoz
     runs-on: ubuntu-latest
     steps:

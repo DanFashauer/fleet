@@ -22,7 +22,8 @@ permissions:
 
 jobs:
   build-binaries:
-    runs-on: ubuntu-4core
+    # The public fork uses a standard GitHub-hosted runner.
+    runs-on: ${{ github.repository == 'DanFashauer/fleet' && 'ubuntu-22.04' || 'ubuntu-4core' }}
     steps:
       - name: Harden Runner
         uses: step-security/harden-runner@9af89fc71515a100421586dfdb3dc9c984fbf411 # v2.19.4
